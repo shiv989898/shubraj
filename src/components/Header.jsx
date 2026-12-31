@@ -43,7 +43,7 @@ export default function Header({
           <img
             src={BRAND.logo}
             alt="SRJ — Shubhraj Jewels"
-            className="h-[58px] w-auto object-contain transition-transform duration-300 hover:scale-[1.03] sm:h-[62px]"
+            className="h-[46px] w-auto object-contain transition-transform duration-300 hover:scale-[1.03] sm:h-[50px]"
           />
         </button>
 
