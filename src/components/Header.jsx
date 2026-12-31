@@ -1,6 +1,5 @@
 import { useState } from 'react';
 import { Menu, X, Heart, Phone } from 'lucide-react';
-import { SilverCrescentIcon, FacetDiamondIcon } from './BrandIcons';
 import { BRAND } from '../data/siteData';
 
 const NAV_ITEMS = [
@@ -86,18 +85,13 @@ export default function Header({
             type="button"
             onClick={() => handleNav(isSilver ? 'home' : 'sylvara')}
             title={isSilver ? 'Switch to Gold House' : 'Switch to Silver House'}
-            className={`hidden items-center gap-1.5 py-1 text-[11px] font-medium uppercase tracking-[0.18em] whitespace-nowrap transition-colors md:inline-flex ${
+            className={`hidden items-center py-1 text-[11px] font-medium uppercase tracking-[0.18em] whitespace-nowrap transition-colors md:inline-flex ${
               isSilver
                 ? 'text-[#E4B94F] hover:text-[#F2CE6B]'
                 : 'text-[#CBD5E1]/90 hover:text-white'
             }`}
           >
-            {isSilver ? (
-              <FacetDiamondIcon className="h-4 w-4" />
-            ) : (
-              <SilverCrescentIcon className="h-4 w-4" />
-            )}
-            <span>{isSilver ? 'Gold' : 'Silver'}</span>
+            {isSilver ? 'Gold' : 'Silver'}
           </button>
 
           <span
@@ -186,17 +180,12 @@ export default function Header({
             <button
               type="button"
               onClick={() => handleNav(isSilver ? 'home' : 'sylvara')}
-              className={`mt-2 flex items-center justify-center gap-2 rounded-sm border px-4 py-2.5 text-[11px] font-semibold uppercase tracking-[0.18em] transition ${
+              className={`mt-2 flex items-center justify-center rounded-sm border px-4 py-2.5 text-[11px] font-semibold uppercase tracking-[0.18em] transition ${
                 isSilver
                   ? 'border-[#D8A636]/45 text-[#F2CE6B]'
                   : 'border-[#CBD5E1]/35 text-[#DCE5F0]'
               }`}
             >
-              {isSilver ? (
-                <FacetDiamondIcon className="h-3.5 w-3.5" />
-              ) : (
-                <SilverCrescentIcon className="h-3.5 w-3.5" />
-              )}
               {isSilver ? 'Switch to Gold House' : 'Switch to Silver House'}
             </button>
             <a

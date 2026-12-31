@@ -278,7 +278,6 @@ export default function HomePage({
                 onClick={() => onNavigate('sylvara')}
                 className="mt-8 inline-flex items-center gap-2.5 rounded-sm bg-[#CBD5E1] px-6 py-3.5 text-xs font-semibold uppercase tracking-[0.2em] text-[#07111F] transition hover:bg-white"
               >
-                <SilverCrescentIcon className="h-4 w-4" />
                 Enter Silver House
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
               </button>
